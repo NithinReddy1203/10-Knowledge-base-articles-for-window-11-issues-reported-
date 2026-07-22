@@ -73,15 +73,8 @@ Separating content (data) from formatting (template code) mirrors how structured
 │   ├── 07-no-audio.docx
 │   ├── 08-monitor-not-detected.docx
 │   ├── 09-overheating.docx
-│   └── 10-bluetooth-not-connecting.docx
-├── assets/                          # source PNG diagrams used in each article
-│   ├── 01_wifi.png
-│   ├── 02_slow.png
-│   └── ... (one per article)
-└── scripts/                         # content pipeline (see "How These Documents Were Built")
-    ├── articles-data.js
-    ├── make_diagrams.py
-    └── build-docx.js
+├── └── 10-bluetooth-not-connecting.docx
+
 ```
 
 ## Notes for Reviewers
